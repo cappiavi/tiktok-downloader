@@ -1,0 +1,9 @@
+2026-07-16 12:06:15 | INFO     | __main__ | Starting TikTok No-Watermark Downloader Bot...
+2026-07-16 12:06:15 | INFO     | __main__ | Database ready at data\bot.db
+2026-07-16 12:06:16 | INFO     | __main__ | Logged in as @tikwebserverbot (id=8807973165)
+2026-07-16 12:06:16 | INFO     | aiogram.dispatcher | Start polling
+2026-07-16 12:06:16 | INFO     | aiogram.dispatcher | Run polling for bot @tikwebserverbot id=8807973165 - 'Tikkitok - Tiktok Video Downloader'
+2026-07-16 12:06:18 | INFO     | aiogram.dispatcher | Polling stopped
+2026-07-16 12:06:18 | INFO     | __main__ | Bot shut down cleanly.
+2026-07-16 12:06:18 | INFO     | aiogram.dispatcher | Polling stopped for bot @tikwebserverbot id=8807973165 - 'Tikkitok - Tiktok Video Downloader'
+2026-07-16 12:06:18 | INFO     | __main__ | Bot stopped by user.
